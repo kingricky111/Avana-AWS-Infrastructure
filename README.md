@@ -25,6 +25,8 @@ Rather than focusing on a single application deployment, each example explores a
 
 ### 1. Account Creation & Identity Verification
 
+![Account Verification Architecture](diagrams/account-verification.png)
+
 **Services explored:**
 
 - Amazon Cognito
