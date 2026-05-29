@@ -1,0 +1,20 @@
+# Terraform
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+crash.log
+
+# Terraform variable files
+*.tfvars
+*.tfvars.json
+
+# IDE
+.vscode/
+
+# Mac
+.DS_Store
+
+# Environment files
+.env
+.env.*
